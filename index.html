@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeWithAll – Intelligent Education Solutions</title>
+  <!-- Default theme (swap to theme-dark.css for dark version) -->
+  <link id="theme-style" rel="stylesheet" href="theme-light.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Background orbs (light/dark compatible) -->
+  <div class="bg-orbs">
+    <div class="bg-orb bg-orb--1"></div>
+    <div class="bg-orb bg-orb--2"></div>
+    <div class="bg-orb bg-orb--3"></div>
+    <div class="bg-orb bg-orb--4"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="navbar">
+    <div class="nav__inner container">
+      <a href="index.html" class="nav__logo">
+        <div class="nav__logo-icon">✦</div>
+        WeWithAll
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact" class="nav__cta">Contact</a></li>
+        <li><button id="themeToggle" class="btn--theme" aria-label="Switch theme">🌓</button></li>
+      </ul>
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero__content container">
+      <div class="hero__badge">
+        <span class="hero__badge-dot"></span> AI-Powered Education Platforms
+      </div>
+      <h1 class="hero__title">
+        Intelligent <span class="text-gradient">Learning</span><br>for Schools & Coaching
+      </h1>
+      <p class="hero__desc">
+        Automate assessments, personalise learning paths, and gain deep insights with our
+        suite of AI tools built for modern educators.
+      </p>
+      <div class="hero__buttons">
+        <a href="products.html" class="btn btn--primary">Explore Products</a>
+        <a href="#pricing" class="btn btn--outline">View Pricing</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section section--alt" id="services">
+    <div class="container">
+      <span class="section__label reveal">What We Do</span>
+      <h2 class="section__title reveal">AI-Powered <span class="text-gradient">Solutions</span></h2>
+      <p class="section__subtitle reveal">
+        From automated grading to predictive analytics, our tools help educators focus on
+        what matters most – teaching.
+      </p>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-card__icon service-card__icon--teal">📊</div>
+          <h3 class="service-card__title">Smart Analytics</h3>
+          <p class="service-card__desc">Real-time dashboards that track student progress and highlight learning gaps.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-card__icon service-card__icon--blue">✍️</div>
+          <h3 class="service-card__title">Auto Assessment</h3>
+          <p class="service-card__desc">AI‑graded assignments with instant feedback, saving teachers hours every week.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-card__icon service-card__icon--purple">🎯</div>
+          <h3 class="service-card__title">Adaptive Learning</h3>
+          <p class="service-card__desc">Personalised curriculum paths that adjust to each student’s pace and style.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-card__icon service-card__icon--teal">🤖</div>
+          <h3 class="service-card__title">AI Tutor</h3>
+          <p class="service-card__desc">24/7 virtual assistant that answers doubts and generates practice exercises.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-card__icon service-card__icon--blue">📈</div>
+          <h3 class="service-card__title">Predictive Insights</h3>
+          <p class="service-card__desc">Forecast student outcomes and intervene early to improve results.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-card__icon service-card__icon--purple">🔐</div>
+          <h3 class="service-card__title">Content Management</h3>
+          <p class="service-card__desc">AI‑tagged resource library with powerful search – find anything in seconds.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats / Counter -->
+  <section class="section stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <span class="stat-number" data-target="150">0</span>
+          <span class="stat-label">Schools Onboarded</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-target="45">0</span><span>k+</span>
+          <span class="stat-label">Students Supported</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-target="98">0</span><span>%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-target="24">0</span><span>/7</span>
+          <span class="stat-label">AI Availability</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about__visual reveal">
+        <div class="about__visual-inner">
+          <div class="about__visual-emoji">🚀</div>
+          <p>Bridging AI & Classrooms</p>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="section__label">About NexusAI</span>
+        <h2 class="section__title">Empowering <span class="text-gradient">Educators</span> with AI</h2>
+        <p style="color:var(--text-secondary); line-height:1.8; margin-bottom:1.5rem;">
+          Founded by a team of educators and AI engineers, we build intuitive, secure, and
+          research‑backed solutions that integrate seamlessly into existing school workflows.
+          Our mission is to make advanced technology accessible to every coaching centre and
+          school, regardless of size.
+        </p>
+        <a href="#team" class="btn btn--outline">Meet Our Team</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section section--alt" id="pricing">
+    <div class="container">
+      <span class="section__label reveal">Pricing Plans Need to be discussed</span>
+      <h2 class="section__title reveal">Simple, <span class="text-gradient">Transparent</span> Pricing</h2>
+      <div class="pricing-toggle reveal">
+        <button class="pricing-toggle-btn active" data-period="monthly">Monthly</button>
+        <button class="pricing-toggle-btn" data-period="yearly">Yearly (save 20%)</button>
+      </div>
+      <div class="pricing-grid reveal">
+        <div class="pricing-card">
+          <h3 class="pricing-name">Starter</h3>
+          <div class="pricing-price" data-monthly="₹4,999" data-yearly="₹47,990">₹4,999<span>/mo</span></div>
+          <ul class="pricing-features">
+            <li>Up to 200 students</li>
+            <li>Basic Analytics</li>
+            <li>Auto Assessment</li>
+            <li>Email Support</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary">Get Started</a>
+        </div>
+        <div class="pricing-card pricing-card--popular">
+          <span class="pricing-badge">Most Popular</span>
+          <h3 class="pricing-name">Professional</h3>
+          <div class="pricing-price" data-monthly="₹9,999" data-yearly="₹95,990">₹9,999<span>/mo</span></div>
+          <ul class="pricing-features">
+            <li>Up to 1,000 students</li>
+            <li>Advanced Analytics & Insights</li>
+            <li>Adaptive Learning Paths</li>
+            <li>AI Tutor Integration</li>
+            <li>Priority Support</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary">Get Started</a>
+        </div>
+        <div class="pricing-card">
+          <h3 class="pricing-name">Enterprise</h3>
+          <div class="pricing-price" data-monthly="Custom" data-yearly="Custom">Custom</div>
+          <ul class="pricing-features">
+            <li>Unlimited students</li>
+            <li>Full Platform Access</li>
+            <li>Dedicated Account Manager</li>
+            <li>Custom Integrations</li>
+            <li>24/7 Phone Support</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <span class="section__label reveal">Testimonials</span>
+      <h2 class="section__title reveal">Trusted by <span class="text-gradient">Educators</span></h2>
+      <div class="testimonial-slider reveal" id="testimonialSlider">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <p class="testimonial-text">"NexusAI has completely transformed our assessment process. Teachers save 10+ hours a week and student results improved by 22%."</p>
+            <p class="testimonial-author">— Dr. Anjali Verma, Principal, Delhi Public School</p>
+          </div>
+          <div class="testimonial-card">
+            <p class="testimonial-text">"The adaptive learning paths helped our coaching centre personalise education for 500+ students – a true game‑changer."</p>
+            <p class="testimonial-author">— Rajesh Iyer, Director, IIT Academy</p>
+          </div>
+          <div class="testimonial-card">
+            <p class="testimonial-text">"Implementing the AI tutor reduced our doubt‑clearing load by 60%. Students love the instant feedback."</p>
+            <p class="testimonial-author">— Sneha Patel, Founder, Bright Minds</p>
+          </div>
+        </div>
+        <div class="testimonial-controls">
+          <button class="testimonial-prev" id="testimonialPrev">←</button>
+          <button class="testimonial-next" id="testimonialNext">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt" id="faq">
+    <div class="container">
+      <span class="section__label reveal">FAQ</span>
+      <h2 class="section__title reveal">Frequently Asked <span class="text-gradient">Questions</span></h2>
+      <div class="faq-grid reveal">
+        <div class="faq-item">
+          <button class="faq-question">How does the AI tutor work? <span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Our AI tutor uses natural language processing to understand student queries and provides step‑by‑step explanations across subjects.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Is my data secure? <span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Absolutely. All data is encrypted in transit and at rest. We comply with FERPA and local education data protection standards.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Can I integrate with my existing LMS? <span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Yes, we offer seamless integrations with popular LMS platforms like Moodle, Google Classroom, and Canvas.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Do you provide training for teachers? <span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>We provide comprehensive onboarding and live training sessions, plus 24/7 documentation and video tutorials.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="section" id="team">
+    <div class="container">
+      <span class="section__label reveal">Our Team</span>
+      <h2 class="section__title reveal">The Minds Behind <span class="text-gradient">NexusAI</span></h2>
+      <div class="team-grid reveal">
+        <div class="team-card">
+          <div class="team-card__image-wrap"><img src="vedha.jpeg" alt="Vedha" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="team-card__image-placeholder" style="display:none;">AM</div></div>
+          <div class="team-card__info-base"><h3 class="team-card__name">VedhaShree</h3><p class="team-card__role">Chief Strategy Officer</p></div>
+          <div class="team-card__detail-overlay">
+            <p class="team-card__bio">An exceptional Chief Strategy Officer who transforms vision into impactful execution and drives sustainable growth with strategic brilliance </p>
+            <div class="team-card__tags"><span class="team-card__tag">AI Strategy</span><span class="team-card__tag">EdTech</span></div>
+            <div class="team-card__social"><a href="#">🔗 LinkedIn</a><a href="#">🐦 Twitter</a></div>
+          </div>
+          <div class="team-card__glow-line"></div>
+        </div>
+        <div class="team-card">
+          <div class="team-card__image-wrap"><img src="shinchan.jpeg" alt="Priya Sharma" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="team-card__image-placeholder" style="display:none;">PS</div></div>
+          <div class="team-card__info-base"><h3 class="team-card__name">Shinchan</h3><p class="team-card__role">Chief Design Officer</p></div>
+          <div class="team-card__detail-overlay">
+            <p class="team-card__bio">A visionary Chief Design Officer who blends creativity, innovation, and user-centric thinking to craft outstanding experiences and brand identity.</p>
+            <div class="team-card__tags"><span class="team-card__tag">UIUX</span><span class="team-card__tag">Design Systems</span></div>
+            <div class="team-card__social"><a href="#">🔗 LinkedIn</a><a href="#">🐦 Twitter</a></div>
+          </div>
+          <div class="team-card__glow-line"></div>
+        </div>
+        <div class="team-card">
+          <div class="team-card__image-wrap"><img src="ayan.jpeg" alt="Rohan Gupta" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="team-card__image-placeholder" style="display:none;">RG</div></div>
+          <div class="team-card__info-base"><h3 class="team-card__name">Aayan</h3><p class="team-card__role">Office Meme Manager</p></div>
+          <div class="team-card__detail-overlay">
+            <p class="team-card__bio">Keeps the office alive with humor, perfectly timed memes, and legendary jokes that turn stressful days into fun moments</p>
+            <div class="team-card__tags"><span class="team-card__tag">Humor Specialist</span><span class="team-card__tag">Mood Booster</span></div>
+            <div class="team-card__social"><a href="#">🔗 LinkedIn</a><a href="#">🐦 Twitter</a></div>
+          </div>
+          <div class="team-card__glow-line"></div>
+        </div>
+          <div class="team-card">
+          <div class="team-card__image-wrap"><img src="ayan.jpeg" alt="Rohan Gupta" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="team-card__image-placeholder" style="display:none;">RG</div></div>
+          <div class="team-card__info-base"><h3 class="team-card__name">Aayan</h3><p class="team-card__role">Office Meme Manager</p></div>
+          <div class="team-card__detail-overlay">
+            <p class="team-card__bio">Keeps the office alive with humor, perfectly timed memes, and legendary jokes that turn stressful days into fun moments</p>
+            <div class="team-card__tags"><span class="team-card__tag">Humor Specialist</span><span class="team-card__tag">Mood Booster</span></div>
+            <div class="team-card__social"><a href="#">🔗 LinkedIn</a><a href="#">🐦 Twitter</a></div>
+          </div>
+          <div class="team-card__glow-line"></div>
+        </div>
+        <div class="team-card">
+          <div class="team-card__image-wrap"><img src="https://picsum.photos/400/500?random=40" alt="Sneha Kapoor" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="team-card__image-placeholder" style="display:none;">SK</div></div>
+          <div class="team-card__info-base"><h3 class="team-card__name">Sneha Kapoor</h3><p class="team-card__role">Director of Partnerships</p></div>
+          <div class="team-card__detail-overlay">
+            <p class="team-card__bio">Former school principal connecting NexusAI with institutions nationwide.</p>
+            <div class="team-card__tags"><span class="team-card__tag">Partnerships</span><span class="team-card__tag">Education</span></div>
+            <div class="team-card__social"><a href="#">🔗 LinkedIn</a><a href="#">🐦 Twitter</a></div>
+          </div>
+          <div class="team-card__glow-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--alt" id="contact">
+    <div class="container">
+      <div class="contact-wrapper reveal">
+        <span class="section__label">Get In Touch</span>
+        <h2 class="section__title">Let’s <span class="text-gradient">Transform</span> Your Institution</h2>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Full Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Email Address" required />
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="4" placeholder="Tell us about your needs..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Send Message</button>
+        </form>
+        <p style="margin-top:1rem;"><a href="mailto:chetan@wewithall.com" class="contact-email">📧 hello@wewithall.com</a></p>
+      </div>
+    </div>
+  </section>
+
+
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>We with all</h4>
+        <p>Intelligent tools for modern education.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>aicoachchetan@wewithall.com</p>
+        <p>+91 8792381530</p>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 wewithall. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
